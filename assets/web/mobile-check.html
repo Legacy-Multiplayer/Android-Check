@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<script>
+(function answer() {
+    if (!window.legacy || !legacy.triggerServerEvent) return setTimeout(answer, 100);
+    legacy.triggerServerEvent("mobile:answer", /Android/i.test(navigator.userAgent));
+})();
+</script>
